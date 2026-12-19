@@ -19,4 +19,28 @@ jobs:
         with:
           tag_name: ${{ inputs.tag || github.ref_name }}
           target_commitish: ${{ github.sha }}
+          body: |
+            Lithuanian TV and radio channels. Open **LithuaniaTV.html** in any browser, no install needed.
+
+            **Apps for every device** are attached too: Windows (`-Setup-` installer or `portable.exe`), Mac (`.dmg`: arm64 = Apple chip, x64 = Intel), Linux (`.AppImage` or `.deb`), Android (`.apk`) and iPhone (`.ipa`, install with AltStore or Sideloadly).
           files: LithuaniaTV.html
+      - name: Keep the page for the apps
+        run: mkdir -p _web && cp "LithuaniaTV.html" _web/index.html
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: _web }
+
+  apps:
+    needs: release
+    uses: Vakajank-cy/nova-setup/.github/workflows/web-app.yml@main
+    permissions:
+      contents: write
+    with:
+      tag: ${{ inputs.tag || github.ref_name }}
+      name: "LithuaniaTV"
+      id: com.vakajank.lithuaniatv
+      file: LithuaniaTV
+      icon: assets/icon.png
+      background: "#14080a"
+      accent: "#c1272d"
+      description: "Lithuanian TV and radio channels in one app."
+      description-lt: "Lietuvos TV ir radijo kanalai vienoje programoje."

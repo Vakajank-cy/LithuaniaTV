@@ -9,6 +9,18 @@ The app plays public live streams (HLS) with [hls.js](https://github.com/video-d
 
 **[⬇ Download LithuaniaTV.html](../../releases/latest/download/LithuaniaTV.html)** — open it in any browser (Windows, Mac, Linux or phone). Nothing to install.
 
+### Apps for every device
+
+On the [latest release](../../releases/latest) you can also download a real app:
+
+| Device | File |
+|---|---|
+| Windows | `LithuaniaTV-Setup-x.y.z.exe` (installer) or `LithuaniaTV-x.y.z-portable.exe` |
+| Mac | `LithuaniaTV-x.y.z-mac-arm64.dmg` (Apple chip) or `-mac-x64.dmg` (Intel) |
+| Linux | `LithuaniaTV-x.y.z-linux-x64.AppImage` or `.deb` |
+| Android | `LithuaniaTV.apk` |
+| iPhone | `LithuaniaTV.ipa` (install with AltStore or Sideloadly) |
+
 ## Channels
 
 | TV | Radio |
