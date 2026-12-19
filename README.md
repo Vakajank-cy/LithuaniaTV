@@ -2,7 +2,7 @@
 
 Watch Lithuanian TV channels and listen to Lithuanian radio in your browser — no sign-up, no ads, no backend.
 
-The app plays public live streams (HLS) with [hls.js](https://github.com/video-dev/hls.js). The interface is in English, or in Lithuanian if your browser language is Lithuanian.
+The app plays public live streams (HLS) with [hls.js](https://github.com/video-dev/hls.js). The interface is in Lithuanian, English and Russian: it follows your browser language, and you can switch with LT / EN / RU at the top.
 
 
 ## Download
